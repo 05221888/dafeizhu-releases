@@ -3,9 +3,9 @@
 `com.wuwu.dafeizhu.browser`（大肥猪手机版）的应用内更新清单与发布文件，配合 1.1.27+ 客厅「设置 → 应用更新」使用。本仓库只放 `update.json`、Release 分卷与增量补丁，不放应用源码、账号或本机数据。
 
 - `update.json`：当前稳定版清单（package / versionCode / versionName / size / sha256 / parts / notes / publishedAt，以及 1.1.29+ 的 `patches`）。`size` 与 `sha256` 是完整 APK 的值。
-- 当前版本 **1.1.31（versionCode 35）**：Gitee Release `v1.1.31` 的完整包分为 `dafeizhu-1.1.31.apk.001` … `.004`（每卷 ≤90,000,000 字节，合计 296,640,134 字节，整包 SHA-256 `6c74b62d061d6738e0c6338516c6f766ec5fd5957e4fa4f7a3de3c7398cd51ab`），`parts` 数组按序给出每卷的 `url/size/sha256`。
-- 增量补丁：`patches` 项含 `fromVersionCode/fromVersionName/fromSha256/url/size/sha256`。`v1.1.31` 带有 `dafeizhu-1.1.30-to-1.1.31.dfzpatch`（2,612,054 字节，SHA-256 `faa7ba8088d781e78209742a79a416074c852069616afe02a8689df4ef929a50`），只用于 `versionCode=34`（1.1.30，已装 APK SHA-256 `0bc312b5ee90d44dbe085cb0b6cb2d413f41053f102a1c1f563fb5fbedab48bf`）。应用内更新器优先下载匹配补丁、校验基准并合成整包，再验整包 SHA-256/包名/版本/签名；合成失败回退完整分卷。
-- Gitee 仓库附件配额 1 GB，当前保留最近三个 Release：`v1.1.29`、`v1.1.30`、`v1.1.31`；`v1.1.28` 附件已在备份后清理。1.1.30 及更早的旧更新器不识别 `patches` 时走当前清单的完整分卷。1.1.29 起支持增量。
+- 当前版本 **1.1.33（versionCode 37）**：Gitee Release `v1.1.33` 的完整包分为 `dafeizhu-1.1.33.apk.001` … `.004`（每卷 ≤90,000,000 字节，合计 296,640,174 字节，整包 SHA-256 `1e70c100634d7340829cf8655706f328036cf0c7e0b6c9f8f12e164bedb7d2a6`），`parts` 数组按序给出每卷的 `url/size/sha256`。
+- 增量补丁：`patches` 项含 `fromVersionCode/fromVersionName/fromSha256/url/size/sha256`。`v1.1.33` 带有 `dafeizhu-1.1.32-to-1.1.33.dfzpatch`（2,612,162 字节，SHA-256 `1fbc55eeac977f71ceba4b0eacb104e981e6ed338cd22e10e29994b1d16ee835`），只用于 `versionCode=36`（1.1.32，已装 APK SHA-256 `3d823b2989966f8bc3b11650a30376f59a8796bc92b57c835967be9cbc9a7594`）。应用内更新器优先下载匹配补丁、校验基准并合成整包，再验整包 SHA-256/包名/版本/签名；合成失败回退完整分卷。
+- Gitee 仓库附件配额 1 GB，当前保留最近三个 Release：`v1.1.31`、`v1.1.32`、`v1.1.33`；`v1.1.28`/`v1.1.29`/`v1.1.30` 已在备份后清理。当前清单仅带 `1.1.32→1.1.33` 补丁，其它已装版本走完整分卷；1.1.29 起支持增量。
 - 完整包：逐卷校验、按序拼回完整 APK，再校验整包 SHA-256、包名、版本号、versionName 与签名证书；全部通过才调起 Android 系统安装界面（不会静默安装）。1.1.29+ 的系统确认页由透明中转 Activity 打开，等待安装时客厅更新卡提供「重新打开」按钮。
 - 主清单：<https://gitee.com/wushenghuang/dafeizhu-releases/raw/main/update.json>
 - GitHub 镜像清单：<https://raw.githubusercontent.com/05221888/dafeizhu-releases/main/update.json>（分卷与补丁 URL 仍指向 Gitee Release 附件）
