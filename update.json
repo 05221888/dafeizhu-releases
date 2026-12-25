@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "package": "com.wuwu.dafeizhu.browser",
+  "versionCode": 32,
+  "versionName": "1.1.28",
+  "size": 296634786,
+  "sha256": "7c5f753cfba91bc7a2344cfbe179a5529f953c367a1de7e0262837fa16a75c15",
+  "parts": [
+    {
+      "url": "https://gitee.com/wushenghuang/dafeizhu-releases/releases/download/v1.1.28/dafeizhu-1.1.28.apk.001",
+      "size": 90000000,
+      "sha256": "96ce9dcf5b2d293fad921a3489f2839d0eccf40c844d1ca5c639ee444963b98c"
+    },
+    {
+      "url": "https://gitee.com/wushenghuang/dafeizhu-releases/releases/download/v1.1.28/dafeizhu-1.1.28.apk.002",
+      "size": 90000000,
+      "sha256": "85265aafaeee0f6c03ce11ed8256d071a8d86ccf7df9b0930546f1a637c15f44"
+    },
+    {
+      "url": "https://gitee.com/wushenghuang/dafeizhu-releases/releases/download/v1.1.28/dafeizhu-1.1.28.apk.003",
+      "size": 90000000,
+      "sha256": "8c43c771a0dd44cb16a04ddbbaf4bc6939e8ce4c404a3c5e85aa8fa75a1f8c90"
+    },
+    {
+      "url": "https://gitee.com/wushenghuang/dafeizhu-releases/releases/download/v1.1.28/dafeizhu-1.1.28.apk.004",
+      "size": 26634786,
+      "sha256": "62f539f6a71dea53ff001aa0b84dee59a074583737b6f574c90519017bf357a0"
+    }
+  ],
+  "notes": "大肥猪 · 手机版 1.1.28\n\n首个带应用内检查更新的公开版本。装好这一版后，以后可以在大肥猪内部直接更新。\n\n- 客厅「设置 → 应用更新」：打开客厅自动检查一次，也可以手动检查；发现新版本时顶栏出现向下箭头，点开直达更新区。\n- 应用内下载：显示进度与大小，可以取消；下载完成后校验 SHA-256、包名、版本号与签名，必须和当前大肥猪一致。\n- 调起系统安装：首次需要允许「大肥猪」安装未知应用，之后在系统安装界面点「更新」；装完重新打开大肥猪。\n- 顶栏与设置底部版本号改为读取应用真实版本，不再写死。\n- 跳广告房间（商店下载）与房间商店等原有功能不变。",
+  "publishedAt": "2026-12-25T15:07:14Z"
+}
