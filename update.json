@@ -1,42 +1,42 @@
 {
   "schema": 1,
   "package": "com.wuwu.dafeizhu.browser",
-  "versionCode": 34,
-  "versionName": "1.1.30",
-  "size": 296639650,
-  "sha256": "0bc312b5ee90d44dbe085cb0b6cb2d413f41053f102a1c1f563fb5fbedab48bf",
+  "versionCode": 35,
+  "versionName": "1.1.31",
+  "size": 296640134,
+  "sha256": "6c74b62d061d6738e0c6338516c6f766ec5fd5957e4fa4f7a3de3c7398cd51ab",
   "parts": [
     {
-      "url": "https://gitee.com/wushenghuang/dafeizhu-releases/releases/download/v1.1.30/dafeizhu-1.1.30.apk.001",
+      "url": "https://gitee.com/wushenghuang/dafeizhu-releases/releases/download/v1.1.31/dafeizhu-1.1.31.apk.001",
       "size": 90000000,
-      "sha256": "f4031ac9bd9185fa22cfb3de8b14e8deee2ac5a6ed00345326f1e7ff64025f51"
+      "sha256": "7021d3150a1518cf3ea35a4bb9c423659becc30163f9f8d48d9e24e1a98a2faf"
     },
     {
-      "url": "https://gitee.com/wushenghuang/dafeizhu-releases/releases/download/v1.1.30/dafeizhu-1.1.30.apk.002",
+      "url": "https://gitee.com/wushenghuang/dafeizhu-releases/releases/download/v1.1.31/dafeizhu-1.1.31.apk.002",
       "size": 90000000,
-      "sha256": "7650179d72057dc755fadea4a47d90159766655d4bf848e92fba0d3ce8950ceb"
+      "sha256": "02fd67c5b34da25b4f75cf9b12f11dcf7766d15227ef99c346452398a6537605"
     },
     {
-      "url": "https://gitee.com/wushenghuang/dafeizhu-releases/releases/download/v1.1.30/dafeizhu-1.1.30.apk.003",
+      "url": "https://gitee.com/wushenghuang/dafeizhu-releases/releases/download/v1.1.31/dafeizhu-1.1.31.apk.003",
       "size": 90000000,
-      "sha256": "5ceea4c9700f1e8a883b5cde2f5f2e5202538ac34a74727b6e8b646d8b8ecde4"
+      "sha256": "50ebf95e872b10fa335141de177ba4512ed9b2b16712d44b1c05970db7cec715"
     },
     {
-      "url": "https://gitee.com/wushenghuang/dafeizhu-releases/releases/download/v1.1.30/dafeizhu-1.1.30.apk.004",
-      "size": 26639650,
-      "sha256": "c20bd46f4c55d9f79ec62f74c07cb6ab12b9d910ebad871cb3fa7e8b0be3755f"
+      "url": "https://gitee.com/wushenghuang/dafeizhu-releases/releases/download/v1.1.31/dafeizhu-1.1.31.apk.004",
+      "size": 26640134,
+      "sha256": "8bf9d8165d9a57b7fa66f9b151e2d1656de5cc3905b1326b0082e427d0392784"
     }
   ],
   "patches": [
     {
-      "fromVersionCode": 33,
-      "fromVersionName": "1.1.29",
-      "fromSha256": "f557e5c93c277d59c286ae0a0bc70154de200c6193b45dfe4fec39cdf2925750",
-      "url": "https://gitee.com/wushenghuang/dafeizhu-releases/releases/download/v1.1.30/dafeizhu-1.1.29-to-1.1.30.dfzpatch",
-      "size": 21481,
-      "sha256": "473780552c633e607dc1ec6c1df6832527d68a515bf4ede5aef3c16a5aec16bf"
+      "fromVersionCode": 34,
+      "fromVersionName": "1.1.30",
+      "fromSha256": "0bc312b5ee90d44dbe085cb0b6cb2d413f41053f102a1c1f563fb5fbedab48bf",
+      "url": "https://gitee.com/wushenghuang/dafeizhu-releases/releases/download/v1.1.31/dafeizhu-1.1.30-to-1.1.31.dfzpatch",
+      "size": 2612054,
+      "sha256": "faa7ba8088d781e78209742a79a416074c852069616afe02a8689df4ef929a50"
     }
   ],
-  "notes": "大肥猪 · 手机版 1.1.30\n\n从 1.1.29 升到这一版，实际只下载了约 21 KB 的增量补丁；完整包约 283 MB 留作校验失败时的回退。\n\n- 增量更新：清单带 `patches`，客户端匹配当前已装版本的 SHA-256 后，只下载增量补丁并在手机上合成新版 APK；整包 SHA-256、包名、版本号与签名照旧全部校验，校验不过自动回退完整包。\n- 增量合成进度、完整包大小与补丁大小都在「设置 → 应用更新」里显示。\n- 系统安装确认页由透明中转打开；等待确认时更新卡多了「没看到系统确认页？点这里重新打开」按钮，即使确认页被切到后台也能一键拉回。\n- 首次仍需允许大肥猪安装未知应用，并在系统安装页点「更新」；没有静默安装。",
-  "publishedAt": "2026-12-25T16:35:06Z"
+  "notes": "大肥猪 · 手机版 1.1.31\n\n个人版/分享版房间商店找回完整房间与内容源；纯壳版继续使用不带内容源的纯壳商店。\n\n- 个人版/分享版改读商店 `full` 分支：搜磁力 1.0.0（10 个源）、书房 1.1.11（含 2,800+ 书源）、看视频 1.0.0（含片源）、听音乐 1.0.0（网易云/酷我）重新可下载；已装的纯壳书房/看视频会显示「更新」，更新后带回内置源。\n- 纯壳版继续读取 `main` 分支的干净目录；1.1.30 及更早所有版本仍读 `main`。\n- 商店「管理源」会显示当前构建对应的官方目录与镜像。",
+  "publishedAt": "2026-12-25T17:04:51Z"
 }
