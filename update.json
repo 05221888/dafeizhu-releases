@@ -1,42 +1,42 @@
 {
   "schema": 1,
   "package": "com.wuwu.dafeizhu.browser",
-  "versionCode": 36,
-  "versionName": "1.1.32",
-  "size": 296640438,
-  "sha256": "3d823b2989966f8bc3b11650a30376f59a8796bc92b57c835967be9cbc9a7594",
+  "versionCode": 37,
+  "versionName": "1.1.33",
+  "size": 296640174,
+  "sha256": "1e70c100634d7340829cf8655706f328036cf0c7e0b6c9f8f12e164bedb7d2a6",
   "parts": [
     {
-      "url": "https://gitee.com/wushenghuang/dafeizhu-releases/releases/download/v1.1.32/dafeizhu-1.1.32.apk.001",
+      "url": "https://gitee.com/wushenghuang/dafeizhu-releases/releases/download/v1.1.33/dafeizhu-1.1.33.apk.001",
       "size": 90000000,
-      "sha256": "dcd465196b362a6e67b2c48984b58a3055f91bea8a5af5ba836eb9181b79e9e8"
+      "sha256": "e10d04c9f426386b6bac2d5d93427d8033da26ba06759973a3c103e8ad961f1e"
     },
     {
-      "url": "https://gitee.com/wushenghuang/dafeizhu-releases/releases/download/v1.1.32/dafeizhu-1.1.32.apk.002",
+      "url": "https://gitee.com/wushenghuang/dafeizhu-releases/releases/download/v1.1.33/dafeizhu-1.1.33.apk.002",
       "size": 90000000,
-      "sha256": "a8b1369b15a97f4057eabfbcdb5bdbe406c87850f0b01ebe1d57804f6fc8a2ab"
+      "sha256": "81bf462249e76d45547bc99b36ba62b6d557d89605d6d56d4acdc048d1a27619"
     },
     {
-      "url": "https://gitee.com/wushenghuang/dafeizhu-releases/releases/download/v1.1.32/dafeizhu-1.1.32.apk.003",
+      "url": "https://gitee.com/wushenghuang/dafeizhu-releases/releases/download/v1.1.33/dafeizhu-1.1.33.apk.003",
       "size": 90000000,
-      "sha256": "cf5cc9b5b8192768f1b6a7205eb2025cc7a527fdcafabcf76913b3be76f5590c"
+      "sha256": "8c10052112096dfb683edd169de2d215a562a5468f84eab4555b9eff5918876a"
     },
     {
-      "url": "https://gitee.com/wushenghuang/dafeizhu-releases/releases/download/v1.1.32/dafeizhu-1.1.32.apk.004",
-      "size": 26640438,
-      "sha256": "dd03fe07d42f4193c72b0f03d85278c5078c7386c0f74ebc6846be55e8100d10"
+      "url": "https://gitee.com/wushenghuang/dafeizhu-releases/releases/download/v1.1.33/dafeizhu-1.1.33.apk.004",
+      "size": 26640174,
+      "sha256": "85d5be52bdb06e7219148c73e1ae3cbe05e4ae145cda3737801edc23c26ac745"
     }
   ],
   "patches": [
     {
-      "fromVersionCode": 35,
-      "fromVersionName": "1.1.31",
-      "fromSha256": "6c74b62d061d6738e0c6338516c6f766ec5fd5957e4fa4f7a3de3c7398cd51ab",
-      "url": "https://gitee.com/wushenghuang/dafeizhu-releases/releases/download/v1.1.32/dafeizhu-1.1.31-to-1.1.32.dfzpatch",
-      "size": 2650358,
-      "sha256": "f65b89183fae78cba484b12702eb7488954c573d12d794cde234cf4c75cf27f3"
+      "fromVersionCode": 36,
+      "fromVersionName": "1.1.32",
+      "fromSha256": "3d823b2989966f8bc3b11650a30376f59a8796bc92b57c835967be9cbc9a7594",
+      "url": "https://gitee.com/wushenghuang/dafeizhu-releases/releases/download/v1.1.33/dafeizhu-1.1.32-to-1.1.33.dfzpatch",
+      "size": 2612162,
+      "sha256": "1fbc55eeac977f71ceba4b0eacb104e981e6ed338cd22e10e29994b1d16ee835"
     }
   ],
-  "notes": "大肥猪 · 手机版 1.1.32\n\n修复房间搜索框点击后不出输入法/只出半截候选条。\n\n- 去掉首页、书房、搜磁力、听音乐等页面叠加的重复弹键盘调用；WebView 点击输入框时只由原生唤起一次，另保留全站唯一一次延迟兜底。\n- 原生补弹前先检查软键盘面板是否已经完整显示（高度超过 100dp），600ms 内不重复请求；微信输入法不再反复取消弹出动画。",
-  "publishedAt": "2026-12-25T19:05:06Z"
+  "notes": "大肥猪 · 手机版 1.1.33\n\n修复搜索框点击后软键盘不弹出/只显示候选条的两层问题。\n\n- 去除首页、书房、搜磁力、听音乐等页面叠加的重复 `showSoftInput` 催弹：触摸输入框时只由 WebView 原生唤起一次；触摸按下前先置好窗口软输入模式，800ms 兜底仅在仍聚焦且键盘面板高度不足 100dp 时补一次，正常键盘展开后直接跳过。\n- 微信输入法只显示 132px 候选条属于输入法进程全局异常（系统设置搜索框同样复现），强制停止微信输入法后重新选择即可恢复完整键盘，与房间页面无关。",
+  "publishedAt": "2026-12-25T19:18:17Z"
 }
