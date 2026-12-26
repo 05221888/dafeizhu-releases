@@ -1,66 +1,74 @@
 {
   "schema": 1,
   "package": "com.wuwu.dafeizhu.browser",
-  "versionCode": 42,
-  "versionName": "1.1.38",
-  "size": 298086178,
-  "sha256": "45a5427670fead542f65694a4e9a13b412e0f89aafaa4c105e08c0fc949fdcd7",
+  "versionCode": 43,
+  "versionName": "1.1.39",
+  "size": 298394838,
+  "sha256": "d67f8f8e0ac840fb57bf6bdbc625483d4209168025f29c5349559aadc83880f0",
   "parts": [
     {
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.38/dafeizhu-1.1.38.apk.001",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.39/dafeizhu-1.1.39.apk.001",
       "size": 90000000,
-      "sha256": "4b20900c4809a9774b424d4beb2a4a646c4c45b074e7fec7507fa0ac799be698"
+      "sha256": "b6803e922fcd1ecbed9be250c71bcd0b4a1e45aa68943031d1fca26d698c1980"
     },
     {
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.38/dafeizhu-1.1.38.apk.002",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.39/dafeizhu-1.1.39.apk.002",
       "size": 90000000,
-      "sha256": "8d71fdfdad98d2dea4fcbab2ecf0bd8caf769a4515a0973f16a5317099e40c96"
+      "sha256": "a9bd45e69c9892b69e6e2a1a436424318f9faa176148e9782bcc0fbb05c3945b"
     },
     {
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.38/dafeizhu-1.1.38.apk.003",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.39/dafeizhu-1.1.39.apk.003",
       "size": 90000000,
-      "sha256": "6fd868d92b1396ffb522b9fc265f6764e7efd2c193d25d81ef26b2e32d8f1f2e"
+      "sha256": "6870b1c63507c8e581b1050071c5c21f04dd6949c79f4407801f583b576073dc"
     },
     {
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.38/dafeizhu-1.1.38.apk.004",
-      "size": 28086178,
-      "sha256": "6c4528726b2c68ab7eb9a95e9f84f3d295d6f956db3b5a799e27d341ad147f41"
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.39/dafeizhu-1.1.39.apk.004",
+      "size": 28394838,
+      "sha256": "956a44504ba5ff8de7aa035c0deb3fe267901553f6ffae218e092e1d1b1910c8"
     }
   ],
   "patches": [
     {
+      "fromVersionCode": 42,
+      "fromVersionName": "1.1.38",
+      "fromSha256": "45a5427670fead542f65694a4e9a13b412e0f89aafaa4c105e08c0fc949fdcd7",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.39/dafeizhu-1.1.38-to-1.1.39.dfzpatch",
+      "size": 2961684,
+      "sha256": "b64a53b9c5f06c64c69bc5ef6c1524020893020e64ea87cdea72dcd53311ca76"
+    },
+    {
       "fromVersionCode": 41,
       "fromVersionName": "1.1.37",
       "fromSha256": "ce3b5a6f7e5a0aa01237a3971c45934fbf2815cbe80489d2af825c3d1d3bcd78",
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.38/dafeizhu-1.1.37-to-1.1.38.dfzpatch",
-      "size": 2653262,
-      "sha256": "4c4f27d9fd4c8b2de822f8a255bec5614192cd04c5e004dcbfcb55bf30480b20"
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.39/dafeizhu-1.1.37-to-1.1.39.dfzpatch",
+      "size": 2962027,
+      "sha256": "2e82d8f544f44f0500626619f6183419676677fe719589680f49d27bfa6634ac"
     },
     {
       "fromVersionCode": 40,
       "fromVersionName": "1.1.36",
       "fromSha256": "963d16ebc7bfa3e2ea9b5cdf4ebabc7201fec2b9ff306ed30193331a7bfa6794",
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.38/dafeizhu-1.1.36-to-1.1.38.dfzpatch",
-      "size": 2653264,
-      "sha256": "975410bc32c7a526ba1b5c316778e8a5620a0ea131b4ed8a6ee5adfaf1b10682"
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.39/dafeizhu-1.1.36-to-1.1.39.dfzpatch",
+      "size": 2962033,
+      "sha256": "6e1db0f240890f2e015be9ef618681e131f3f4e38c07a83446751a0bbb889b66"
     },
     {
       "fromVersionCode": 39,
       "fromVersionName": "1.1.35",
       "fromSha256": "c11dc0140b9a3ee8ce9b0c65108bb06cbb5b816d6228a98066e02acd935b7b82",
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.38/dafeizhu-1.1.35-to-1.1.38.dfzpatch",
-      "size": 2653261,
-      "sha256": "f082129b20cbe686f6028beaaead95c64225273bb725a8bf8ee9a29145f1702b"
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.39/dafeizhu-1.1.35-to-1.1.39.dfzpatch",
+      "size": 2962028,
+      "sha256": "b1472fc8c003c19248f709e61475adcc0a06e3a4c09ac9dd7a3880a957527cd7"
     },
     {
       "fromVersionCode": 37,
       "fromVersionName": "1.1.33",
       "fromSha256": "1e70c100634d7340829cf8655706f328036cf0c7e0b6c9f8f12e164bedb7d2a6",
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.38/dafeizhu-1.1.33-to-1.1.38.dfzpatch",
-      "size": 3975806,
-      "sha256": "c58c1abb6bc0ff6daa9b2219676f71af5439e298ad1d0813bf3cea94e865e591"
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.39/dafeizhu-1.1.33-to-1.1.39.dfzpatch",
+      "size": 4283472,
+      "sha256": "4f83abe54aa4e6604af6d6ed6cdbaf635e8c5fbc0a7b3b03b3bee0c4a57cb6a9"
     }
   ],
-  "notes": "大肥猪 · 手机版 1.1.38\n\n跳广告再提速：参考 GKD v1.13.2 标准无障碍模式的事件机制（独立实现，未复制其 GPL 代码）。\n\n- 内容变化事件即时触发，通知合并 0ms；按钮挂上来就扫，不再等 120ms 轮询。\n- 内容事件可把已排的 120ms / 自定义轮询提前到立即扫；扫描中被阻塞时，新内容事件会触发立即补扫。\n- 内容事件只做一次性扫描，不再留下 8 秒后台轮询；页面稳定 5 秒且距上次点击 3 秒后，按 GKD 的 100ms 窗口合并内容事件防刷。\n- 状态 / 窗口事件继续保留 8 秒轮询兜底；系统 UI 事件不取消扫描，根窗口暂时不是目标包也不提前结束。\n- 自定义规则仍是「选应用 → 输入按钮上的一个词 → 保存这个词」。",
-  "publishedAt": "2026-12-26T17:20:49Z"
+  "notes": "大肥猪 · 手机版 1.1.39\n\n跳广告接入 GKD 订阅规则：原有词条/自定义规则没命中时，自动执行 Lin-arm 订阅（id 667 / v671）的全量规则。\n\n- 全量归一化：1026 个应用、2591 个 app 组、4101 条 app 规则 + 3 个全局组、5 条全局规则；3826 个唯一选择器经 GKD 官方引擎编译 0 错误。\n- 默认启用广告四类：开屏广告、局部广告、全屏广告、分段广告；提示/功能/其他类随包保留但不默认启用，避免误点普通“关闭/确定”。\n- 覆盖互动广告、信息流卡片、弹窗与全屏广告：支持 matches / anyMatches / excludeMatches / excludeAllMatches、Activity 前缀、组级继承、preKeys 前置链、冷却/最大次数/resetMatch，以及 click / clickCenter / back / longClick / longClickCenter / swipe / none 和坐标表达式。\n- 规则后台预热，不阻塞首条内容事件；保存过自定义词条/规则的应用不再运行全局泛化兜底，但该应用的 GKD 专属规则照常生效；node_whitelist 对 GKD 命中同样排除。\n- 规则随 APK 内置，不联网、不新增权限；GKD 官方选择器（GPLv3）源码与许可证随仓库放在 android/gkd/。",
+  "publishedAt": "2026-12-26T18:33:13Z"
 }
