@@ -7,22 +7,22 @@
   "sha256": "45a5427670fead542f65694a4e9a13b412e0f89aafaa4c105e08c0fc949fdcd7",
   "parts": [
     {
-      "url": "https://gitee.com/wushenghuang/dafeizhu-releases/releases/download/v1.1.38/dafeizhu-1.1.38.apk.001",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.38/dafeizhu-1.1.38.apk.001",
       "size": 90000000,
       "sha256": "4b20900c4809a9774b424d4beb2a4a646c4c45b074e7fec7507fa0ac799be698"
     },
     {
-      "url": "https://gitee.com/wushenghuang/dafeizhu-releases/releases/download/v1.1.38/dafeizhu-1.1.38.apk.002",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.38/dafeizhu-1.1.38.apk.002",
       "size": 90000000,
       "sha256": "8d71fdfdad98d2dea4fcbab2ecf0bd8caf769a4515a0973f16a5317099e40c96"
     },
     {
-      "url": "https://gitee.com/wushenghuang/dafeizhu-releases/releases/download/v1.1.38/dafeizhu-1.1.38.apk.003",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.38/dafeizhu-1.1.38.apk.003",
       "size": 90000000,
       "sha256": "6fd868d92b1396ffb522b9fc265f6764e7efd2c193d25d81ef26b2e32d8f1f2e"
     },
     {
-      "url": "https://gitee.com/wushenghuang/dafeizhu-releases/releases/download/v1.1.38/dafeizhu-1.1.38.apk.004",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.38/dafeizhu-1.1.38.apk.004",
       "size": 28086178,
       "sha256": "6c4528726b2c68ab7eb9a95e9f84f3d295d6f956db3b5a799e27d341ad147f41"
     }
@@ -32,7 +32,7 @@
       "fromVersionCode": 41,
       "fromVersionName": "1.1.37",
       "fromSha256": "ce3b5a6f7e5a0aa01237a3971c45934fbf2815cbe80489d2af825c3d1d3bcd78",
-      "url": "https://gitee.com/wushenghuang/dafeizhu-releases/releases/download/v1.1.38/dafeizhu-1.1.37-to-1.1.38.dfzpatch",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.38/dafeizhu-1.1.37-to-1.1.38.dfzpatch",
       "size": 2653262,
       "sha256": "4c4f27d9fd4c8b2de822f8a255bec5614192cd04c5e004dcbfcb55bf30480b20"
     },
@@ -40,7 +40,7 @@
       "fromVersionCode": 40,
       "fromVersionName": "1.1.36",
       "fromSha256": "963d16ebc7bfa3e2ea9b5cdf4ebabc7201fec2b9ff306ed30193331a7bfa6794",
-      "url": "https://gitee.com/wushenghuang/dafeizhu-releases/releases/download/v1.1.38/dafeizhu-1.1.36-to-1.1.38.dfzpatch",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.38/dafeizhu-1.1.36-to-1.1.38.dfzpatch",
       "size": 2653264,
       "sha256": "975410bc32c7a526ba1b5c316778e8a5620a0ea131b4ed8a6ee5adfaf1b10682"
     },
@@ -48,7 +48,7 @@
       "fromVersionCode": 39,
       "fromVersionName": "1.1.35",
       "fromSha256": "c11dc0140b9a3ee8ce9b0c65108bb06cbb5b816d6228a98066e02acd935b7b82",
-      "url": "https://gitee.com/wushenghuang/dafeizhu-releases/releases/download/v1.1.38/dafeizhu-1.1.35-to-1.1.38.dfzpatch",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.38/dafeizhu-1.1.35-to-1.1.38.dfzpatch",
       "size": 2653261,
       "sha256": "f082129b20cbe686f6028beaaead95c64225273bb725a8bf8ee9a29145f1702b"
     },
@@ -56,7 +56,7 @@
       "fromVersionCode": 37,
       "fromVersionName": "1.1.33",
       "fromSha256": "1e70c100634d7340829cf8655706f328036cf0c7e0b6c9f8f12e164bedb7d2a6",
-      "url": "https://gitee.com/wushenghuang/dafeizhu-releases/releases/download/v1.1.38/dafeizhu-1.1.33-to-1.1.38.dfzpatch",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.38/dafeizhu-1.1.33-to-1.1.38.dfzpatch",
       "size": 3975806,
       "sha256": "c58c1abb6bc0ff6daa9b2219676f71af5439e298ad1d0813bf3cea94e865e591"
     }
