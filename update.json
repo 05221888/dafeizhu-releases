@@ -1,74 +1,74 @@
 {
   "schema": 1,
   "package": "com.wuwu.dafeizhu.browser",
-  "versionCode": 45,
-  "versionName": "1.1.41",
-  "size": 298404024,
-  "sha256": "8b715bd552a0626b1b947b38629b74e7a836784bba42c27730e59cc0f2e5cc3b",
+  "versionCode": 46,
+  "versionName": "1.1.42",
+  "size": 298403540,
+  "sha256": "b774a4399e1bee804cee845df30bcffc8b80267025febb23fad2637b37df63ba",
   "parts": [
     {
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.41/dafeizhu-1.1.41.apk.001",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.42/dafeizhu-1.1.42.apk.001",
       "size": 90000000,
-      "sha256": "4cdb4b0cae1e247934c85d83935f602cf9667316a5ec77397f8a3b083d1c3a6d"
+      "sha256": "b5ac433d70b6c6b67c753afa7ce438b7594cfb26b4474b4aa15a3390fab9b1c6"
     },
     {
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.41/dafeizhu-1.1.41.apk.002",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.42/dafeizhu-1.1.42.apk.002",
       "size": 90000000,
-      "sha256": "c70f580ac9ce909ce48baff6589c4f812a49fbe64c6080c179058b17d2a23111"
+      "sha256": "f337370f3eb6a587fe03ae2497534086b4b41e6cb1176b43b8fab4139b03879f"
     },
     {
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.41/dafeizhu-1.1.41.apk.003",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.42/dafeizhu-1.1.42.apk.003",
       "size": 90000000,
-      "sha256": "7274ab76e29ff48b5575b633848541a91ec1c6f7f282a43189c1fbfd4de7f177"
+      "sha256": "b2d75ac58198342493b631aabe7aae4bc310164faad2e04b57a24b915ae250b4"
     },
     {
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.41/dafeizhu-1.1.41.apk.004",
-      "size": 28404024,
-      "sha256": "4bd1b5dfe6a3f4c395e857cd2ba9d79bf44df7674a9b06ec6b51cd2facbff9b7"
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.42/dafeizhu-1.1.42.apk.004",
+      "size": 28403540,
+      "sha256": "11f03ab0713d1ca2c8bf3e927809fe1f4784d30d5ef820142ece059e744f312c"
     }
   ],
   "patches": [
     {
+      "fromVersionCode": 45,
+      "fromVersionName": "1.1.41",
+      "fromSha256": "8b715bd552a0626b1b947b38629b74e7a836784bba42c27730e59cc0f2e5cc3b",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.42/dafeizhu-1.1.41-to-1.1.42.dfzpatch",
+      "size": 2786952,
+      "sha256": "f52d027e72c7eaca0835278b0ea0644b8cab8e55ea84318524c8ea232682b328"
+    },
+    {
       "fromVersionCode": 44,
       "fromVersionName": "1.1.40",
       "fromSha256": "e2daad90df0eb3625eb8d581a56f82428e389ba23a76b21ff7c8daa80ff876b7",
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.41/dafeizhu-1.1.40-to-1.1.41.dfzpatch",
-      "size": 2787152,
-      "sha256": "d79855027e2270bf7941d8ce5f99367561b2360b4b354ae7820e267e58d4e856"
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.42/dafeizhu-1.1.40-to-1.1.42.dfzpatch",
+      "size": 2786947,
+      "sha256": "e91a0306ad78b6e2d2bc15d1784917f6237bcff55833fbb4657ba89cc64957e4"
     },
     {
       "fromVersionCode": 43,
       "fromVersionName": "1.1.39",
       "fromSha256": "d67f8f8e0ac840fb57bf6bdbc625483d4209168025f29c5349559aadc83880f0",
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.41/dafeizhu-1.1.39-to-1.1.41.dfzpatch",
-      "size": 2812851,
-      "sha256": "bb60a9801fddcd62980d694b21562452aea8727725b0c15adf2a221270b51b64"
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.42/dafeizhu-1.1.39-to-1.1.42.dfzpatch",
+      "size": 2812674,
+      "sha256": "32a5832a97349a764c1707b83f2e683baa571d5e1287368e2d4d1270bd4672d6"
     },
     {
       "fromVersionCode": 42,
       "fromVersionName": "1.1.38",
       "fromSha256": "45a5427670fead542f65694a4e9a13b412e0f89aafaa4c105e08c0fc949fdcd7",
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.41/dafeizhu-1.1.38-to-1.1.41.dfzpatch",
-      "size": 3013394,
-      "sha256": "c79688c86b8ab3a42c1bb5f4e0bd6c3c44d62016e996173edf105acfee003f16"
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.42/dafeizhu-1.1.38-to-1.1.42.dfzpatch",
+      "size": 3013219,
+      "sha256": "c68b4d7dd29e246246f96572de2cf1bf2c2258a33b5e729c1d29d1fbad693714"
     },
     {
       "fromVersionCode": 41,
       "fromVersionName": "1.1.37",
       "fromSha256": "ce3b5a6f7e5a0aa01237a3971c45934fbf2815cbe80489d2af825c3d1d3bcd78",
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.41/dafeizhu-1.1.37-to-1.1.41.dfzpatch",
-      "size": 3013744,
-      "sha256": "e7af52e5d11c6fe0b129e9601b1fffa34bc62d4a13bcf9a46668ca0d3c343f1c"
-    },
-    {
-      "fromVersionCode": 40,
-      "fromVersionName": "1.1.36",
-      "fromSha256": "963d16ebc7bfa3e2ea9b5cdf4ebabc7201fec2b9ff306ed30193331a7bfa6794",
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.41/dafeizhu-1.1.36-to-1.1.41.dfzpatch",
-      "size": 3013747,
-      "sha256": "f2868eeb6da7726e934bc86ca493e091293b55966664381d7ced43a76950ba72"
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.42/dafeizhu-1.1.37-to-1.1.42.dfzpatch",
+      "size": 3013568,
+      "sha256": "b91ce21248b88328fd414a3155d00634e3f5b9575c8ada8a784d9ada38674f59"
     }
   ],
-  "notes": "大肥猪 · 手机版 1.1.41\n\n更新大肥猪后，不用再去系统设置里重新开无障碍了。\n\n- 大肥猪会记住你开过无障碍（跳广告 / 续火花 / 手机 Agent 开过一次即算）。以后每次更新被 Android 停掉无障碍，打开大肥猪时后台自动补回，并轻提示「已自动恢复无障碍服务」。\n- 自动恢复走两条路：① 有 root 的手机：第一次在房间页点「去开启」会弹一次 root 授权，允许后自动开好并顺手授权给大肥猪，以后静默恢复不再弹窗；② 也可以用 adb 授一次 WRITE_SECURE_SETTINGS 权限，同样静默恢复。\n- 两条路都不通时（没 root 或拒绝了授权），跳广告 / 续火花 / 手机 Agent 房间里的「去开启」会直接打开本应用的无障碍详情页，不用再翻系统设置长列表。\n- 从旧版本升上来：之前开过跳广告或续火花总开关的会自动沿用。装好 1.1.41 后若无障碍被系统关了，到任意需要无障碍的房间点一次「去开启」（弹 root 授权就点允许），以后更新就全自动。",
-  "publishedAt": "2026-12-27T02:39:00Z"
+  "notes": "大肥猪 · 手机版 1.1.42\n\n无障碍自动恢复改为静默，不再弹「已自动恢复无障碍服务」提示；没 root 也能用。\n\n- 更新大肥猪后被系统停掉的无障碍，打开大肥猪时后台静默补回，成功不弹任何提示；房间页「去开启」一键恢复成功也只刷新状态，不弹提示。\n- 不需要 root：电脑 adb 一次性授权即可静默恢复：\n  adb shell pm grant com.wuwu.dafeizhu.browser android.permission.WRITE_SECURE_SETTINGS\n  （授权一次，以后更新自动恢复都走这条；拔掉数据线也能用）\n- 没有授权也没关系：跳广告 / 续火花 / 手机 Agent 里的「去开启」在恢复不了时会改成直接打开「大肥猪」的无障碍详情页，少翻菜单。\n- 房间商店同步更新：跳广告、续火花房间 1.1.2（恢复成功不再弹老提示）。",
+  "publishedAt": "2026-12-27T02:53:28Z"
 }
