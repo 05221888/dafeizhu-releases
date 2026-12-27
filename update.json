@@ -1,74 +1,82 @@
 {
   "schema": 1,
   "package": "com.wuwu.dafeizhu.browser",
-  "versionCode": 49,
-  "versionName": "1.1.45",
-  "size": 299437544,
-  "sha256": "4173be598952d57335c9f5be0fd623cdab601055fdcac7e5b55d895a38fb2e52",
+  "versionCode": 50,
+  "versionName": "1.1.46",
+  "size": 299437876,
+  "sha256": "d6d6e409d535889caf413d91891152cda0c587e7b0ce64fcbf786d721bc836fc",
   "parts": [
     {
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.45/dafeizhu-1.1.45.apk.001",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.46/dafeizhu-1.1.46.apk.001",
       "size": 90000000,
-      "sha256": "6d45da21850e4cf27010e111f126bdb0d89eb33dd4f790fb7645be3bcd9184d2"
+      "sha256": "cc6af50f7c2eefdaa83c0e1ac1847b3509fd43fac623400d4365cc677ff849e0"
     },
     {
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.45/dafeizhu-1.1.45.apk.002",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.46/dafeizhu-1.1.46.apk.002",
       "size": 90000000,
-      "sha256": "b51c6cb307c061c7729b80f9d69db4d7c1a63833556e6c6f8b4b4aa43b033ca1"
+      "sha256": "45d254591aa5b557573939e4b8d91bb2a14aa40a79b2775f6293213ba8d0df66"
     },
     {
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.45/dafeizhu-1.1.45.apk.003",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.46/dafeizhu-1.1.46.apk.003",
       "size": 90000000,
-      "sha256": "2daf0f3d835b94470eb3d5b17dbed0c362fdf1b31fba683bdc8f52058510edbf"
+      "sha256": "73c9ea0b5ef2a63f8b517416695aa771446a25f24188034c12a40309d494e1f1"
     },
     {
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.45/dafeizhu-1.1.45.apk.004",
-      "size": 29437544,
-      "sha256": "cd560dd036badd39c7f6c6be8dcff81c0cc25648dad782355a7121c259b18c5a"
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.46/dafeizhu-1.1.46.apk.004",
+      "size": 29437876,
+      "sha256": "dd2bc801c5a941bcfabb2930e4d7196d5b134d0edee225315b6b862326e999c9"
     }
   ],
   "patches": [
     {
+      "fromVersionCode": 49,
+      "fromVersionName": "1.1.45",
+      "fromSha256": "4173be598952d57335c9f5be0fd623cdab601055fdcac7e5b55d895a38fb2e52",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.46/dafeizhu-1.1.45-to-1.1.46.dfzpatch",
+      "size": 2934726,
+      "sha256": "0691135ecd3d225793db0168c689ec93e65f5f42cae476112d0f7e6387f7b864"
+    },
+    {
       "fromVersionCode": 48,
       "fromVersionName": "1.1.44",
       "fromSha256": "007b2a1813053dab267353e4f9f6516ac1907ccbe468f2c6f9809e41a99949b2",
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.45/dafeizhu-1.1.44-to-1.1.45.dfzpatch",
-      "size": 3825797,
-      "sha256": "108f6d538001e7b8023acce8344819502cfbbcaa9974e2d01b34044d28805ccc"
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.46/dafeizhu-1.1.44-to-1.1.46.dfzpatch",
+      "size": 3826259,
+      "sha256": "2ce413fbe379abe8655f1642f4a0d7ef06a1ac9f32c659f5756d860f5e5da5e7"
     },
     {
       "fromVersionCode": 47,
       "fromVersionName": "1.1.43",
       "fromSha256": "1053449e0728a4bdc0434aef7bcba2cfbb7b904a41887b670bc4b10458be2e08",
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.45/dafeizhu-1.1.43-to-1.1.45.dfzpatch",
-      "size": 3825797,
-      "sha256": "081e674cadbcf19fb02c5eb678a6b3af8f51173291a17964defafd91482d4bfc"
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.46/dafeizhu-1.1.43-to-1.1.46.dfzpatch",
+      "size": 3826258,
+      "sha256": "f10e55f41de5634038ed94f95942b75e2e6a916e90c783ab99dd9af9af2ec809"
     },
     {
       "fromVersionCode": 46,
       "fromVersionName": "1.1.42",
       "fromSha256": "b774a4399e1bee804cee845df30bcffc8b80267025febb23fad2637b37df63ba",
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.45/dafeizhu-1.1.42-to-1.1.45.dfzpatch",
-      "size": 3825797,
-      "sha256": "e867d3db1bb12a89a7a00cce6a8f494ef70ed1331a35065843bacbb6a0b4dba4"
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.46/dafeizhu-1.1.42-to-1.1.46.dfzpatch",
+      "size": 3826257,
+      "sha256": "c81adecae53b6134e00566a92cef33e133cdbc567ef74b0fb795338f45071f73"
     },
     {
       "fromVersionCode": 45,
       "fromVersionName": "1.1.41",
       "fromSha256": "8b715bd552a0626b1b947b38629b74e7a836784bba42c27730e59cc0f2e5cc3b",
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.45/dafeizhu-1.1.41-to-1.1.45.dfzpatch",
-      "size": 3825799,
-      "sha256": "f5ec3724ab0d3816bd5139f40263ce3a6b4cf55516d5b47a1e082436d10c28ac"
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.46/dafeizhu-1.1.41-to-1.1.46.dfzpatch",
+      "size": 3826262,
+      "sha256": "c2dd0d57527d47723631d277c45c8c72522ab3bb2b7397a4eb968d692c795cb0"
     },
     {
       "fromVersionCode": 44,
       "fromVersionName": "1.1.40",
       "fromSha256": "e2daad90df0eb3625eb8d581a56f82428e389ba23a76b21ff7c8daa80ff876b7",
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.45/dafeizhu-1.1.40-to-1.1.45.dfzpatch",
-      "size": 3825794,
-      "sha256": "f7a492990e4df02cc2f800dde22b8e9c68aab29dd7756d09e2736397e3c6520c"
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.46/dafeizhu-1.1.40-to-1.1.46.dfzpatch",
+      "size": 3826253,
+      "sha256": "aeba467eb2f23f40e0b7e6f158edb0538fc680cf61f668c917c9b11e3a62b08e"
     }
   ],
-  "notes": "大肥猪 · 手机版 1.1.45\n\n不用装 Shizuku 了：把 Shizuku 开源的无线调试配对能力直接并进大肥猪。\n\n- 新增内置「无线调试授权」页：点 DSH 工作台或跳广告 / 续火花里的「去开启」，按页面 3 步操作——系统 开发者选项 → 无线调试 打开开关 → 点「使用配对码配对设备」→ 下拉通知栏，在「无线调试配对」通知里输入 6 位配对码（系统弹窗不用关，端口自动识别）→ 大肥猪后台自己完成无线 ADB 配对，并立刻用 shell 身份授予写安全设置权限 + 把无障碍开回来。\n- 为什么用通知栏输入：系统配对码弹窗一离开（切 App / 回桌面），配对端口就立刻失效；在通知栏里输入可以保持系统弹窗开着，配对和授权全自动，成功后保持安静不弹提示。\n- 一次配对永久有效：以后更新大肥猪，打开时静默补回无障碍，成功不弹提示。\n- DSH 工作台权限卡片/右下角胶囊改名为「无线调试权限」：不用再安装 Shizuku；配对一次后，重启只需重新打开系统「无线调试」开关，App 会自动连上，不用再输配对码；DSH 的手机 shell 工具也走这条连接（仍是 shell / ADB 级，不是 root）。\n- DSH 手机工具 phone_shizuku 更名为 phone_shell（功能不变）；大肥猪不再依赖、不检测 Shizuku App。\n- 房间商店同步更新：跳广告、续火花房间 1.1.4（适配内置无线调试授权的引导提示）。",
-  "publishedAt": "2026-12-27T13:59:07Z"
+  "notes": "大肥猪 · 手机版 1.1.46\n\n修了两个跳广告规则误触的问题：\n\n- 迅雷横屏看视频不再被自动切回竖屏。原因是跳广告引擎记「当前页面」的变量会被音量条/通知栏等系统窗口事件冲掉，回到迅雷时页面名变成空，限定了主界面才生效的「全屏广告」规则（匹配 close_btn / 关闭）就落到了横屏播放页，正好点中播放器顶栏的关闭键退出播放、回到竖屏主界面。现在改为按应用分别记录当前页面，页面未知时不再执行限定页面的规则；顺带横竖屏切换后坐标尺寸也会即时刷新。\n- 闲鱼刷信息流时，不会再把你自己发的普通帖子当广告长按并自动点「不感兴趣」。订阅规则里「分段广告-信息流广告」这一类在上游就标注了「可能误触，请谨慎开启」，之前默认四类全开；现在默认只开 开屏 / 局部 / 全屏 三类，信息流分段广告（长按 → 不感兴趣）默认关闭。确实需要可以在跳广告房间里打开新增的「分段广告（信息流）」开关。\n- 房间商店同步：跳广告房间 1.1.5（新增「分段广告（信息流）」开关，默认关）。",
+  "publishedAt": "2026-12-27T14:52:26Z"
 }
