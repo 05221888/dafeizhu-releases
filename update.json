@@ -1,82 +1,90 @@
 {
   "schema": 1,
   "package": "com.wuwu.dafeizhu.browser",
-  "versionCode": 51,
-  "versionName": "1.1.47",
-  "size": 299441100,
-  "sha256": "c39f97733148a52810b7619b0899d085353f5d365c6e4dd24c8fb852bb56f1ec",
+  "versionCode": 52,
+  "versionName": "1.1.48",
+  "size": 299445616,
+  "sha256": "d2308ca45ac6beb7f3e97034f9d164810b222dcacc6beef99cb3f90a428e75ca",
   "parts": [
     {
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.47/dafeizhu-1.1.47.apk.001",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.48/dafeizhu-1.1.48.apk.001",
       "size": 90000000,
-      "sha256": "f874b41e86047340b27f51e8b385d60dc133841f89b66ab7884ee8c246581fa5"
+      "sha256": "1779378fef73916680edcf9d03976c646803cd731347765041c85c241d27cb3d"
     },
     {
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.47/dafeizhu-1.1.47.apk.002",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.48/dafeizhu-1.1.48.apk.002",
       "size": 90000000,
-      "sha256": "a39959d1d2ae26a90414aad3fa5d9987a1604148a4824bd9b551c82ddee4743c"
+      "sha256": "d045d7b654486e21e0295bfbc36ad94d3c758cbeb65bf0662100536ac33b9458"
     },
     {
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.47/dafeizhu-1.1.47.apk.003",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.48/dafeizhu-1.1.48.apk.003",
       "size": 90000000,
-      "sha256": "c050eb73da8133bde501f0021a5c1f5e0a5bf8aa267fefc09de91c5cd8d6da48"
+      "sha256": "62d5047fcf1d54d5676c5a77c78385d75178d230b89a358a559a447e3b3093ad"
     },
     {
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.47/dafeizhu-1.1.47.apk.004",
-      "size": 29441100,
-      "sha256": "eacb80dbc377cf7e12dafae7aa58f528ab2e9e823e91b3ca4056905100c1b088"
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.48/dafeizhu-1.1.48.apk.004",
+      "size": 29445616,
+      "sha256": "1ea348aff3198ca18c4a09fb806b5b4be6f8f6b7374c0a2561ee3fb58be209d9"
     }
   ],
   "patches": [
     {
+      "fromVersionCode": 51,
+      "fromVersionName": "1.1.47",
+      "fromSha256": "c39f97733148a52810b7619b0899d085353f5d365c6e4dd24c8fb852bb56f1ec",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.48/dafeizhu-1.1.47-to-1.1.48.dfzpatch",
+      "size": 2944922,
+      "sha256": "1118754b62ea50de43ab22725e90357dbbed057f629145cb34bfe253b7d8e789"
+    },
+    {
       "fromVersionCode": 50,
       "fromVersionName": "1.1.46",
       "fromSha256": "d6d6e409d535889caf413d91891152cda0c587e7b0ce64fcbf786d721bc836fc",
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.47/dafeizhu-1.1.46-to-1.1.47.dfzpatch",
-      "size": 2939250,
-      "sha256": "db760e6e717b0756487c31edad089b0b47eaaec7baaad04692755e1b85715bb0"
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.48/dafeizhu-1.1.46-to-1.1.48.dfzpatch",
+      "size": 2944924,
+      "sha256": "25e6b55a03dce44c3a9b7a580960eb74ae8979d0d746807f45b46e4ccaf3bb88"
     },
     {
       "fromVersionCode": 49,
       "fromVersionName": "1.1.45",
       "fromSha256": "4173be598952d57335c9f5be0fd623cdab601055fdcac7e5b55d895a38fb2e52",
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.47/dafeizhu-1.1.45-to-1.1.47.dfzpatch",
-      "size": 2939253,
-      "sha256": "428db53abd70d0a12f407158c8472e372af11876c6265741ed0688b132d6fe1e"
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.48/dafeizhu-1.1.45-to-1.1.48.dfzpatch",
+      "size": 2944926,
+      "sha256": "e7831792fe0681d9421be80a902aaa62e88468eab6d8eccc7551912dffb513ec"
     },
     {
       "fromVersionCode": 48,
       "fromVersionName": "1.1.44",
       "fromSha256": "007b2a1813053dab267353e4f9f6516ac1907ccbe468f2c6f9809e41a99949b2",
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.47/dafeizhu-1.1.44-to-1.1.47.dfzpatch",
-      "size": 3830735,
-      "sha256": "9eda9c1b07f0901d6e570cd57b3f8e30229944729d911b243eaa0dbaa6b2e8b2"
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.48/dafeizhu-1.1.44-to-1.1.48.dfzpatch",
+      "size": 3836215,
+      "sha256": "6cc1da46d2a6f7b2284f3c7fad789c109b5026b433a252a8111ed0558741391f"
     },
     {
       "fromVersionCode": 47,
       "fromVersionName": "1.1.43",
       "fromSha256": "1053449e0728a4bdc0434aef7bcba2cfbb7b904a41887b670bc4b10458be2e08",
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.47/dafeizhu-1.1.43-to-1.1.47.dfzpatch",
-      "size": 3830733,
-      "sha256": "f7d8c024064150d3b5168333a01cd26378abd5bfd27dc6cb489fecf357e833f4"
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.48/dafeizhu-1.1.43-to-1.1.48.dfzpatch",
+      "size": 3836212,
+      "sha256": "87cb176c9ef0854acc73a02276f9d908f38004c98f8e9060865fbd5e66f38af7"
     },
     {
       "fromVersionCode": 46,
       "fromVersionName": "1.1.42",
       "fromSha256": "b774a4399e1bee804cee845df30bcffc8b80267025febb23fad2637b37df63ba",
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.47/dafeizhu-1.1.42-to-1.1.47.dfzpatch",
-      "size": 3830728,
-      "sha256": "71b17189b4dbecefeeee01a1137fb650a8cc1ce5a8f695c3438eb16270b37784"
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.48/dafeizhu-1.1.42-to-1.1.48.dfzpatch",
+      "size": 3836212,
+      "sha256": "5b21be253739dd9265299e925869ccd3eb21cfbb6c437bff62df50b34de164b0"
     },
     {
       "fromVersionCode": 45,
       "fromVersionName": "1.1.41",
       "fromSha256": "8b715bd552a0626b1b947b38629b74e7a836784bba42c27730e59cc0f2e5cc3b",
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.47/dafeizhu-1.1.41-to-1.1.47.dfzpatch",
-      "size": 3830736,
-      "sha256": "49b23fa4aaf342041b3f2d81800a34edde2174fe5cdd82641880d85133af3a26"
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.48/dafeizhu-1.1.41-to-1.1.48.dfzpatch",
+      "size": 3836219,
+      "sha256": "e30b953759cfc58d6014c1019b5ddaac4b522947609a8431ff06ce4335415e81"
     }
   ],
-  "notes": "大肥猪 · 手机版 1.1.47\n\n新增「目标与复盘」房间（房间商店 → 目标与复盘 → 下载安装），大肥猪第一次带上到点提醒：\n\n- **到点提醒**：给一天里的事设好时间段（比如 09:00–10:30 写周报），到点会弹通知提醒你开始、结束时间到了还没完成再提醒一次；可以「做完了」「10 分钟后再提醒」「知道了」。手机息屏、退出房间也照样提醒（宿主新增系统闹钟能力，重启手机或更新大肥猪后自动重排，卸载房间自动取消它名下的提醒）。Android 12 及以上想准点提醒，可在「目标与复盘 → 回看 → 到点提醒」里点「允许精确闹钟」；没允许会晚几分钟。\n- **每日目标**：1-3-5 法则（每天最多 1 件大事 + 3 件重要 + 5 件小事），支持单次 / 每天 / 工作日重复，可填完成标准、WOOP 心理对照（如果…那么…）与原因；今日页勾选完成、开始计时、跳过、延期到明天。\n- **复盘**：7 种模板（KPT、AAR、YWT、3-2-1、4L、GTD 周复盘、自由写），日复盘 / 周复盘，1–5 打分与状态，历史可回看、编辑。\n- **闲暇**：不知干什么时抽一签，也可以用「自己看」按分类、按时长挑（61 件小事 + 自添），抽签记录留存。\n- **回看**：近 7 天完成率、连续全部完成天数、复盘篇数、近 14 天柱图、月历（每天完成量 + 复盘标记）、模板使用次数，可导出 Markdown / 备份 JSON / 恢复。\n- 页面前端沿用暖瓷 2.0 三主题（暖瓷 bento / 经典 / 极光），房间商店已上架「目标与复盘」1.0.0。",
-  "publishedAt": "2026-12-27T16:28:20Z"
+  "notes": "大肥猪 · 手机版 1.1.48\n\n「目标与复盘」房间升级到 1.0.1（房间商店点更新），同时修复第三方房间的顶部遮挡、新增返回客厅与 DSH 工作台 AI 能力：\n\n- **返回客厅**：房间页面左上角新增「‹ 返回客厅」按钮，一点就关掉房间回到客厅（以前只能按系统返回键）。房间顶部和电量栏不再重合，状态栏、导航栏底色会跟着暖瓷 bento / 经典 / 极光三套主题自动变色。\n- **AI 复盘分析**：如果你手机里装了 DSH 工作台，复盘页多出「✨ AI 分析」——它会读你当天写了什么、目标完成了多少，给出【看见】【卡点】【明天】【提醒】四段建议；可以让它换模型（DSH 配置里的模型都会列出来，选过会记住），也可以把建议「存进复盘」或复制下来。没装 DSH 工作台时会提示未就绪，不影响其它功能。\n- **默认设置**：想每次打开就落在同一页、日复盘/周复盘用同一种模板、闲暇直接按习惯的时长和分类筛，都可以在「回看 → 默认设置」里设好（模板卡右上角也能一键「设为默认」），想还原就点「恢复推荐默认」。\n- **其它**：已存的复盘也能补做 AI 分析并保存；导出的 Markdown 会带上 AI 建议。",
+  "publishedAt": "2026-12-27T17:30:39Z"
 }
