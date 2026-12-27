@@ -1,74 +1,74 @@
 {
   "schema": 1,
   "package": "com.wuwu.dafeizhu.browser",
-  "versionCode": 43,
-  "versionName": "1.1.39",
-  "size": 298394838,
-  "sha256": "d67f8f8e0ac840fb57bf6bdbc625483d4209168025f29c5349559aadc83880f0",
+  "versionCode": 44,
+  "versionName": "1.1.40",
+  "size": 298401332,
+  "sha256": "e2daad90df0eb3625eb8d581a56f82428e389ba23a76b21ff7c8daa80ff876b7",
   "parts": [
     {
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.39/dafeizhu-1.1.39.apk.001",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.40/dafeizhu-1.1.40.apk.001",
       "size": 90000000,
-      "sha256": "b6803e922fcd1ecbed9be250c71bcd0b4a1e45aa68943031d1fca26d698c1980"
+      "sha256": "7ec35d8eac71219bd56d48aa1ca37dd34d466928185684a460921e52db1bb986"
     },
     {
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.39/dafeizhu-1.1.39.apk.002",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.40/dafeizhu-1.1.40.apk.002",
       "size": 90000000,
-      "sha256": "a9bd45e69c9892b69e6e2a1a436424318f9faa176148e9782bcc0fbb05c3945b"
+      "sha256": "b5fd09625866a4ba9c9675510a282cd832fbcfb6d13e4e30be7d5494aba7c4cd"
     },
     {
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.39/dafeizhu-1.1.39.apk.003",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.40/dafeizhu-1.1.40.apk.003",
       "size": 90000000,
-      "sha256": "6870b1c63507c8e581b1050071c5c21f04dd6949c79f4407801f583b576073dc"
+      "sha256": "73b7a29d6433dd4fc795dcf9d2ea600bd49e6412168a4eacff68bf931d28322b"
     },
     {
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.39/dafeizhu-1.1.39.apk.004",
-      "size": 28394838,
-      "sha256": "956a44504ba5ff8de7aa035c0deb3fe267901553f6ffae218e092e1d1b1910c8"
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.40/dafeizhu-1.1.40.apk.004",
+      "size": 28401332,
+      "sha256": "b11902140feb98537f58bde8a41e242f49b8cf48dec82d8c016c6e563cdcc513"
     }
   ],
   "patches": [
     {
+      "fromVersionCode": 43,
+      "fromVersionName": "1.1.39",
+      "fromSha256": "d67f8f8e0ac840fb57bf6bdbc625483d4209168025f29c5349559aadc83880f0",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.40/dafeizhu-1.1.39-to-1.1.40.dfzpatch",
+      "size": 2790700,
+      "sha256": "686d125afeefdd640baa88e4272974b283db3acb91773f0b5ce9e60f19d6909b"
+    },
+    {
       "fromVersionCode": 42,
       "fromVersionName": "1.1.38",
       "fromSha256": "45a5427670fead542f65694a4e9a13b412e0f89aafaa4c105e08c0fc949fdcd7",
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.39/dafeizhu-1.1.38-to-1.1.39.dfzpatch",
-      "size": 2961684,
-      "sha256": "b64a53b9c5f06c64c69bc5ef6c1524020893020e64ea87cdea72dcd53311ca76"
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.40/dafeizhu-1.1.38-to-1.1.40.dfzpatch",
+      "size": 2991395,
+      "sha256": "5de02fa202ed9fc29e72488a969a4253b892c22445365a2e36856814606d3600"
     },
     {
       "fromVersionCode": 41,
       "fromVersionName": "1.1.37",
       "fromSha256": "ce3b5a6f7e5a0aa01237a3971c45934fbf2815cbe80489d2af825c3d1d3bcd78",
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.39/dafeizhu-1.1.37-to-1.1.39.dfzpatch",
-      "size": 2962027,
-      "sha256": "2e82d8f544f44f0500626619f6183419676677fe719589680f49d27bfa6634ac"
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.40/dafeizhu-1.1.37-to-1.1.40.dfzpatch",
+      "size": 2991728,
+      "sha256": "b7b3813056fbd2a1f9e81e0b6f3acfbdd9221a9dce0e69fc5476b189ef1d9be4"
     },
     {
       "fromVersionCode": 40,
       "fromVersionName": "1.1.36",
       "fromSha256": "963d16ebc7bfa3e2ea9b5cdf4ebabc7201fec2b9ff306ed30193331a7bfa6794",
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.39/dafeizhu-1.1.36-to-1.1.39.dfzpatch",
-      "size": 2962033,
-      "sha256": "6e1db0f240890f2e015be9ef618681e131f3f4e38c07a83446751a0bbb889b66"
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.40/dafeizhu-1.1.36-to-1.1.40.dfzpatch",
+      "size": 2991732,
+      "sha256": "a1ab185d9e620f04044e548b21582fccf93d04254fd236c1c97053bd3668afa8"
     },
     {
       "fromVersionCode": 39,
       "fromVersionName": "1.1.35",
       "fromSha256": "c11dc0140b9a3ee8ce9b0c65108bb06cbb5b816d6228a98066e02acd935b7b82",
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.39/dafeizhu-1.1.35-to-1.1.39.dfzpatch",
-      "size": 2962028,
-      "sha256": "b1472fc8c003c19248f709e61475adcc0a06e3a4c09ac9dd7a3880a957527cd7"
-    },
-    {
-      "fromVersionCode": 37,
-      "fromVersionName": "1.1.33",
-      "fromSha256": "1e70c100634d7340829cf8655706f328036cf0c7e0b6c9f8f12e164bedb7d2a6",
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.39/dafeizhu-1.1.33-to-1.1.39.dfzpatch",
-      "size": 4283472,
-      "sha256": "4f83abe54aa4e6604af6d6ed6cdbaf635e8c5fbc0a7b3b03b3bee0c4a57cb6a9"
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.40/dafeizhu-1.1.35-to-1.1.40.dfzpatch",
+      "size": 2991733,
+      "sha256": "041e19e6d78f6bd884d2fea545f7ee8ecfe574c8bafe434101f950be7e4088c8"
     }
   ],
-  "notes": "大肥猪 · 手机版 1.1.39\n\n跳广告接入 GKD 订阅规则：原有词条/自定义规则没命中时，自动执行 Lin-arm 订阅（id 667 / v671）的全量规则。\n\n- 全量归一化：1026 个应用、2591 个 app 组、4101 条 app 规则 + 3 个全局组、5 条全局规则；3826 个唯一选择器经 GKD 官方引擎编译 0 错误。\n- 默认启用广告四类：开屏广告、局部广告、全屏广告、分段广告；提示/功能/其他类随包保留但不默认启用，避免误点普通“关闭/确定”。\n- 覆盖互动广告、信息流卡片、弹窗与全屏广告：支持 matches / anyMatches / excludeMatches / excludeAllMatches、Activity 前缀、组级继承、preKeys 前置链、冷却/最大次数/resetMatch，以及 click / clickCenter / back / longClick / longClickCenter / swipe / none 和坐标表达式。\n- 规则后台预热，不阻塞首条内容事件；保存过自定义词条/规则的应用不再运行全局泛化兜底，但该应用的 GKD 专属规则照常生效；node_whitelist 对 GKD 命中同样排除。\n- 规则随 APK 内置，不联网、不新增权限；GKD 官方选择器（GPLv3）源码与许可证随仓库放在 android/gkd/。",
-  "publishedAt": "2026-12-26T18:33:13Z"
+  "notes": "大肥猪 · 手机版 1.1.40\n\n房间能力插件化：以后用已有能力的新房间、改房间，只发房间包，不用再更新大肥猪。\n\n- 房间包 room.json 新增可选 caps 字段，可声明 5 项通用能力：net（联网代理，不受跨域限制）、clipboard（剪贴板）、open（打开链接）、prefs（房间存储）、notify（通知）。\n- 第三方房间声明了 caps，宿主只注册一个能力桥 DFZCapNative，且只放行声明过的能力；没声明 caps 的房间和以前一样不注册任何 JS 桥。官方房（看视频/书房/音乐/磁力/桌宠/跳广告/续火花）行为不变。\n- 房间页面引入 /assets/dfz-cap.js 即可用 window.DFZCap（fetch / copy / open / get / set / notify）。\n- 商店列表显示每间房申请的能力，下载/更新需二次确认（同意并安装）；从链接/本地安装的完成提示会列出授予的能力。\n- 有桥的房间点外链交给系统浏览器，WebView 只停在自己 origin；能力桥只对自己的页面生效。\n- 房间打包脚本校验 caps 格式并写入目录；商店校验脚本核对目录与包内 room.json 的 caps 一致。",
+  "publishedAt": "2026-12-27T02:07:16Z"
 }
