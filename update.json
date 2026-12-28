@@ -7,22 +7,22 @@
   "sha256": "ee464523dd145d04243e1496f9a2deb300efee875e779ba8209d8e96a16f1b82",
   "parts": [
     {
-      "url": "https://gitee.com/wushenghuang/dafeizhu-releases/releases/download/v1.1.49/dafeizhu-1.1.49.apk.001",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.49/dafeizhu-1.1.49.apk.001",
       "size": 90000000,
       "sha256": "3c8690ad142a5eae60cb8c7a14f3b7ac73a88d2b19b32a7fe8ad95e30c1e25c7"
     },
     {
-      "url": "https://gitee.com/wushenghuang/dafeizhu-releases/releases/download/v1.1.49/dafeizhu-1.1.49.apk.002",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.49/dafeizhu-1.1.49.apk.002",
       "size": 90000000,
       "sha256": "9b0a312b7121f8dea8eaa896ecb8df2dfd01b95d18feb4c5b6bfe7bdbb23c8d7"
     },
     {
-      "url": "https://gitee.com/wushenghuang/dafeizhu-releases/releases/download/v1.1.49/dafeizhu-1.1.49.apk.003",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.49/dafeizhu-1.1.49.apk.003",
       "size": 90000000,
       "sha256": "8fae0881bce759ba3bfb67b11d69969e81246e3043b106404ef86d3f7ac2d195"
     },
     {
-      "url": "https://gitee.com/wushenghuang/dafeizhu-releases/releases/download/v1.1.49/dafeizhu-1.1.49.apk.004",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.49/dafeizhu-1.1.49.apk.004",
       "size": 29272483,
       "sha256": "5ffe60008f7278ad203b98f581691ac7ecfeca80db345f162a84de0572e7edd4"
     }
@@ -32,7 +32,7 @@
       "fromVersionCode": 52,
       "fromVersionName": "1.1.48",
       "fromSha256": "d2308ca45ac6beb7f3e97034f9d164810b222dcacc6beef99cb3f90a428e75ca",
-      "url": "https://gitee.com/wushenghuang/dafeizhu-releases/releases/download/v1.1.49/dafeizhu-1.1.48-to-1.1.49.dfzpatch",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.49/dafeizhu-1.1.48-to-1.1.49.dfzpatch",
       "size": 3001354,
       "sha256": "4dbb7949d2bf3a498cfd39a7778bca14680840100210d1928e8fe383da629136"
     },
@@ -40,7 +40,7 @@
       "fromVersionCode": 51,
       "fromVersionName": "1.1.47",
       "fromSha256": "b85a39b5495297e93156ecfea1fbfab7d90f8ae2181c4a36f3052d468788a41b",
-      "url": "https://gitee.com/wushenghuang/dafeizhu-releases/releases/download/v1.1.49/dafeizhu-1.1.47-to-1.1.49.dfzpatch",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.49/dafeizhu-1.1.47-to-1.1.49.dfzpatch",
       "size": 3003578,
       "sha256": "3319d66698fa7d9972a9c24e611dba71817b2404444b1a96e1f2e6ad3c83e91a"
     }
