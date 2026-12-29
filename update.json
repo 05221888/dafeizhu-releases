@@ -1,58 +1,58 @@
 {
   "schema": 1,
   "package": "com.wuwu.dafeizhu.browser",
-  "versionCode": 54,
-  "versionName": "1.1.50",
-  "size": 299276443,
-  "sha256": "543858f097e87959abb77bb418837263e9ec766064e9159fd3a7a5ddc21c79fa",
+  "versionCode": 55,
+  "versionName": "1.1.51",
+  "size": 299276539,
+  "sha256": "bd468b6e31fb3b9395f0839948c35ed2b38568ffba95bd235fb888d9db02024f",
   "parts": [
     {
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.50/dafeizhu-1.1.50.apk.001",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.51/dafeizhu-1.1.51.apk.001",
       "size": 90000000,
-      "sha256": "5d38c9b63903ea51a870cea6ff54b07ff5bb00703f5dfcfc3621906e49f398ba"
+      "sha256": "ac7c20b2300bb7122b4a12e07c9704eaab313198a12cd3628537a8d588887bf2"
     },
     {
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.50/dafeizhu-1.1.50.apk.002",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.51/dafeizhu-1.1.51.apk.002",
       "size": 90000000,
-      "sha256": "15020482da9e457eb8592b3e97c187d4644b69b58afb8cf224d393c6f32ee626"
+      "sha256": "7132ee082400ef2c7606cf2d4880c982270f8f0520ebee34b74b8e91403774e1"
     },
     {
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.50/dafeizhu-1.1.50.apk.003",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.51/dafeizhu-1.1.51.apk.003",
       "size": 90000000,
-      "sha256": "037f6c68917f7f7735d32e1671a89fa24c304e922149d5d7e1799f464ff0cb7c"
+      "sha256": "edd0c25cf5229ce3b039ae1fdc43c301f73c1903112485d0c9f84b6b97580c87"
     },
     {
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.50/dafeizhu-1.1.50.apk.004",
-      "size": 29276443,
-      "sha256": "84b86f0758b237f35132f8704968b4059ccc0b876a15528dcf048d93e9352e41"
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.51/dafeizhu-1.1.51.apk.004",
+      "size": 29276539,
+      "sha256": "0961eb7e8b9371824089ef7857bf03175abb36bd65bd2c986698858e1e61532f"
     }
   ],
   "patches": [
     {
+      "fromVersionCode": 54,
+      "fromVersionName": "1.1.50",
+      "fromSha256": "543858f097e87959abb77bb418837263e9ec766064e9159fd3a7a5ddc21c79fa",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.51/dafeizhu-1.1.50-to-1.1.51.dfzpatch",
+      "size": 2946768,
+      "sha256": "7500059e6528db3ab2d37e4acd32d67fae0d737f7b605a31181a09eb4c62967a"
+    },
+    {
       "fromVersionCode": 53,
       "fromVersionName": "1.1.49",
       "fromSha256": "ee464523dd145d04243e1496f9a2deb300efee875e779ba8209d8e96a16f1b82",
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.50/dafeizhu-1.1.49-to-1.1.50.dfzpatch",
-      "size": 2946790,
-      "sha256": "6a6eecc2792d62a32fd57b393ddc7e9ce8fb58c72a18fb831d92696fc187c169"
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.51/dafeizhu-1.1.49-to-1.1.51.dfzpatch",
+      "size": 2946775,
+      "sha256": "57246ea10e7f7aa7707366354bcaf3f22cc478e48c5f6ff450127709022012ff"
     },
     {
       "fromVersionCode": 52,
       "fromVersionName": "1.1.48",
       "fromSha256": "d2308ca45ac6beb7f3e97034f9d164810b222dcacc6beef99cb3f90a428e75ca",
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.50/dafeizhu-1.1.48-to-1.1.50.dfzpatch",
-      "size": 3005304,
-      "sha256": "1b1952d1d61d723b9e46c404fa55b7f3323030d59a2a93e0ca42d306b79082aa"
-    },
-    {
-      "fromVersionCode": 51,
-      "fromVersionName": "1.1.47",
-      "fromSha256": "b85a39b5495297e93156ecfea1fbfab7d90f8ae2181c4a36f3052d468788a41b",
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.50/dafeizhu-1.1.47-to-1.1.50.dfzpatch",
-      "size": 3007721,
-      "sha256": "8cff275bfb8ed94f8411c03b7f0e6d3068112573d736fa689762bc7d32245924"
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.51/dafeizhu-1.1.48-to-1.1.51.dfzpatch",
+      "size": 3005298,
+      "sha256": "91c8e4b4ea44920de55ce0d7733d05f6133881e3de3851b77616f96ff1c8b7c9"
     }
   ],
-  "notes": "大肥猪 · 手机版 1.1.50\n\n书房大修（配套书房房 1.1.12），手机上读番茄书单终于能正常读了：\n\n- **「免登录换源读」修好了**：以前它只走 3 个内置番閱镜像，那几个镜像接口现在全挂（502 / 500），点哪本都是「本章没取到正文」。现在改为在 2800 个书源里按书名 + 作者找最像的一本直接读，实测番茄书单里的书都能读到完整正文。\n- **番茄在线不再乱码、不再慢**：以前优先走隐藏 WebView 抽正文，番茄网页正文是混淆字体，抽出来是乱码，还要等十几秒；现在走网页通道自动解码，约 1 秒出正文。搜索也会过滤掉有声书/漫画/漫剧，只留文本版。\n- **「登录番茄」不再白登**：以前跳去独立进程的浏览器，登录 Cookie 书房根本读不到；现在 App 内登录页和书房同进程，手机号 + 验证码登录后自动回到书房，接着读刚才那一章。\n- 发现页、番茄在线页、试读页都有登录入口；不想登录也有「免登录换源读」兜底。",
-  "publishedAt": "2026-12-29T17:33:56Z"
+  "notes": "大肥猪 · 手机版 1.1.51\n\n登录和小界面终于看得清了（配套书房房 1.1.13）：\n\n- **「登录番茄」原生页字放大**：标题 18sp、右上「关闭」16sp 并加大点击区域、底部提示 13.5sp 加深颜色；不再是一行灰色小字。\n- **书房里登录相关的小字全面放大**：发现页「番茄在线 / 番茄离线库 / 本地全本」「换一批 / 登录番茄」改成两行大按钮（40px 高、13px 字）；番茄在线页账号行 13px，未登录时「一键登录」变成 36px 高的橙色按钮；详情弹层标签、试读说明、缓存状态、凭据状态行都调到 12–15px。\n- 同时包含 1.1.50 的书房大修（免登录换源读、番茄在线正文解码、登录桥），没更 1.1.50 的装这一个就全有了。",
+  "publishedAt": "2026-12-29T17:57:37Z"
 }
