@@ -1,50 +1,58 @@
 {
   "schema": 1,
   "package": "com.wuwu.dafeizhu.browser",
-  "versionCode": 53,
-  "versionName": "1.1.49",
-  "size": 299272483,
-  "sha256": "ee464523dd145d04243e1496f9a2deb300efee875e779ba8209d8e96a16f1b82",
+  "versionCode": 54,
+  "versionName": "1.1.50",
+  "size": 299276443,
+  "sha256": "543858f097e87959abb77bb418837263e9ec766064e9159fd3a7a5ddc21c79fa",
   "parts": [
     {
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.49/dafeizhu-1.1.49.apk.001",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.50/dafeizhu-1.1.50.apk.001",
       "size": 90000000,
-      "sha256": "3c8690ad142a5eae60cb8c7a14f3b7ac73a88d2b19b32a7fe8ad95e30c1e25c7"
+      "sha256": "5d38c9b63903ea51a870cea6ff54b07ff5bb00703f5dfcfc3621906e49f398ba"
     },
     {
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.49/dafeizhu-1.1.49.apk.002",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.50/dafeizhu-1.1.50.apk.002",
       "size": 90000000,
-      "sha256": "9b0a312b7121f8dea8eaa896ecb8df2dfd01b95d18feb4c5b6bfe7bdbb23c8d7"
+      "sha256": "15020482da9e457eb8592b3e97c187d4644b69b58afb8cf224d393c6f32ee626"
     },
     {
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.49/dafeizhu-1.1.49.apk.003",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.50/dafeizhu-1.1.50.apk.003",
       "size": 90000000,
-      "sha256": "8fae0881bce759ba3bfb67b11d69969e81246e3043b106404ef86d3f7ac2d195"
+      "sha256": "037f6c68917f7f7735d32e1671a89fa24c304e922149d5d7e1799f464ff0cb7c"
     },
     {
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.49/dafeizhu-1.1.49.apk.004",
-      "size": 29272483,
-      "sha256": "5ffe60008f7278ad203b98f581691ac7ecfeca80db345f162a84de0572e7edd4"
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.50/dafeizhu-1.1.50.apk.004",
+      "size": 29276443,
+      "sha256": "84b86f0758b237f35132f8704968b4059ccc0b876a15528dcf048d93e9352e41"
     }
   ],
   "patches": [
     {
+      "fromVersionCode": 53,
+      "fromVersionName": "1.1.49",
+      "fromSha256": "ee464523dd145d04243e1496f9a2deb300efee875e779ba8209d8e96a16f1b82",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.50/dafeizhu-1.1.49-to-1.1.50.dfzpatch",
+      "size": 2946790,
+      "sha256": "6a6eecc2792d62a32fd57b393ddc7e9ce8fb58c72a18fb831d92696fc187c169"
+    },
+    {
       "fromVersionCode": 52,
       "fromVersionName": "1.1.48",
       "fromSha256": "d2308ca45ac6beb7f3e97034f9d164810b222dcacc6beef99cb3f90a428e75ca",
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.49/dafeizhu-1.1.48-to-1.1.49.dfzpatch",
-      "size": 3001354,
-      "sha256": "4dbb7949d2bf3a498cfd39a7778bca14680840100210d1928e8fe383da629136"
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.50/dafeizhu-1.1.48-to-1.1.50.dfzpatch",
+      "size": 3005304,
+      "sha256": "1b1952d1d61d723b9e46c404fa55b7f3323030d59a2a93e0ca42d306b79082aa"
     },
     {
       "fromVersionCode": 51,
       "fromVersionName": "1.1.47",
       "fromSha256": "b85a39b5495297e93156ecfea1fbfab7d90f8ae2181c4a36f3052d468788a41b",
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.49/dafeizhu-1.1.47-to-1.1.49.dfzpatch",
-      "size": 3003578,
-      "sha256": "3319d66698fa7d9972a9c24e611dba71817b2404444b1a96e1f2e6ad3c83e91a"
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.50/dafeizhu-1.1.47-to-1.1.50.dfzpatch",
+      "size": 3007721,
+      "sha256": "8cff275bfb8ed94f8411c03b7f0e6d3068112573d736fa689762bc7d32245924"
     }
   ],
-  "notes": "大肥猪 · 手机版 1.1.49\n\nDSH 工作台里的 Agent2API 改回**免登录**的手机面板，打开就能直接用：\n\n- **不用再登录管理面板**：从 DSH 工作台 → 设置 → Agent2API 点进去，直接就是手机面板（模型 / 账号 / 签到 / 路由 四个标签），不会再弹「创建管理员账号」或「登录网关管理面板」。\n- **原来那套管理面板入口已去掉**：需要管理员账号登录的桌面版 ui/m 页面不再随 APK 打包，也不再有入口；体积还小了一点。\n- **模型切换、账号状态、一键签到、自动签到开关、路由策略** 都和以前一样，切模型后按提示重启 DSH 生效。",
-  "publishedAt": "2026-12-28T18:12:03Z"
+  "notes": "大肥猪 · 手机版 1.1.50\n\n书房大修（配套书房房 1.1.12），手机上读番茄书单终于能正常读了：\n\n- **「免登录换源读」修好了**：以前它只走 3 个内置番閱镜像，那几个镜像接口现在全挂（502 / 500），点哪本都是「本章没取到正文」。现在改为在 2800 个书源里按书名 + 作者找最像的一本直接读，实测番茄书单里的书都能读到完整正文。\n- **番茄在线不再乱码、不再慢**：以前优先走隐藏 WebView 抽正文，番茄网页正文是混淆字体，抽出来是乱码，还要等十几秒；现在走网页通道自动解码，约 1 秒出正文。搜索也会过滤掉有声书/漫画/漫剧，只留文本版。\n- **「登录番茄」不再白登**：以前跳去独立进程的浏览器，登录 Cookie 书房根本读不到；现在 App 内登录页和书房同进程，手机号 + 验证码登录后自动回到书房，接着读刚才那一章。\n- 发现页、番茄在线页、试读页都有登录入口；不想登录也有「免登录换源读」兜底。",
+  "publishedAt": "2026-12-29T17:33:56Z"
 }
