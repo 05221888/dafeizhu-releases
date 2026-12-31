@@ -1,58 +1,58 @@
 {
   "schema": 1,
   "package": "com.wuwu.dafeizhu.browser",
-  "versionCode": 64,
-  "versionName": "1.1.60",
-  "size": 299313495,
-  "sha256": "ccc12f03ffe52d4561e62ec22901705b04dc3fade2533d012d69fb5e7842f140",
+  "versionCode": 65,
+  "versionName": "1.1.61",
+  "size": 299313539,
+  "sha256": "d2ebd07f4a02a9ddc76555b3d50af45b67afafa85adb8a3cb19f5f4e8d4801f5",
   "parts": [
     {
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.60/dafeizhu-1.1.60.apk.001",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.61/dafeizhu-1.1.61.apk.001",
       "size": 90000000,
-      "sha256": "9d69db7cd9916455d570de692b4d612cd1a97099cedd0dd6512e2f78b6d79800"
+      "sha256": "1cf7130fd9f202582f78718d889be5ba3808c601514cc9ff92446ad214451ee8"
     },
     {
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.60/dafeizhu-1.1.60.apk.002",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.61/dafeizhu-1.1.61.apk.002",
       "size": 90000000,
-      "sha256": "e060dd059a7ca024daf7491f73550a5ac99845301dd09f7f150b9406e61f79f5"
+      "sha256": "fa76f032cac3b6870ff479f394dc04f6f6c2175f450e456eda67c7cb8404a86b"
     },
     {
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.60/dafeizhu-1.1.60.apk.003",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.61/dafeizhu-1.1.61.apk.003",
       "size": 90000000,
-      "sha256": "8bc14ed20cae1efc90cf5caadad5f9c52362a67de8834dd8460d4ab17690ff7e"
+      "sha256": "33f23991deedbf8fff204accefa4921a115fbac252b2d933dca45738b1463fb0"
     },
     {
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.60/dafeizhu-1.1.60.apk.004",
-      "size": 29313495,
-      "sha256": "071ef98ea35e0151f7c1be21983171cb5d93d365be5e9e1e4ee17707d3ba107e"
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.61/dafeizhu-1.1.61.apk.004",
+      "size": 29313539,
+      "sha256": "2c0a37af91ac32bf08cae07a22fe038b4a002985d09b74f824ef8cc91ee76b69"
     }
   ],
   "patches": [
     {
+      "fromVersionCode": 63,
+      "fromVersionName": "1.1.59",
+      "fromSha256": "a030256ec3c59ad5c3631cdb1cafbd975838f0b8ef6ec574b4d66831c6c7a5b8",
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.61/dafeizhu-1.1.59-to-1.1.61.dfzpatch",
+      "size": 2982113,
+      "sha256": "b42ce7d08b2047c2b905037c10ba42251fad5f35f9a7e15f4ba95128ef90466f"
+    },
+    {
       "fromVersionCode": 62,
       "fromVersionName": "1.1.58",
       "fromSha256": "664adb5efbf17aaa37d8d51c7411984c529b6056c55846cfa5ea2ef7c7150b69",
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.60/dafeizhu-1.1.58-to-1.1.60.dfzpatch",
-      "size": 2982429,
-      "sha256": "48e65cc73483a5d695273e23063e2cf56adbb3bd6f8566cf54f92f5af42d4398"
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.61/dafeizhu-1.1.58-to-1.1.61.dfzpatch",
+      "size": 2982114,
+      "sha256": "606808b14bb1653b6a1da5510f103c7a1ac282ea2d3eaae01afcc560ea6536e4"
     },
     {
       "fromVersionCode": 61,
       "fromVersionName": "1.1.57",
       "fromSha256": "ca45a1093bc33ff300fee4cb5a6c556821e161f055bf1e0e570d34d123e7fd43",
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.60/dafeizhu-1.1.57-to-1.1.60.dfzpatch",
-      "size": 2982431,
-      "sha256": "21d25c373d9f73404b781a69ee67f34dbb6eeeb6772ed7b5a0156f671fae1eac"
-    },
-    {
-      "fromVersionCode": 60,
-      "fromVersionName": "1.1.56",
-      "fromSha256": "a194987874692626a948fe6dc69dd5124bfe02f9e8bb0cc8d172709ed55ae40a",
-      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.60/dafeizhu-1.1.56-to-1.1.60.dfzpatch",
-      "size": 2982431,
-      "sha256": "8f2e2e1c5175e4f8ac94abc1ecff7ccd95332e11f06bd8e7684e0bf42aecffd2"
+      "url": "https://github.com/05221888/dafeizhu-releases/releases/download/v1.1.61/dafeizhu-1.1.57-to-1.1.61.dfzpatch",
+      "size": 2982116,
+      "sha256": "49000860adf253af5c08c9bcc181e6e1b838f86049e74f4e4373fffbd316e50c"
     }
   ],
-  "notes": "大肥猪 · 手机版 1.1.60\n\n- **录屏全程不再弹底部提示**：开始时不弹提示、转屏自动分段不提示、停止保存后也不再弹「已保存到相册（xx · xx MB）」，屏幕上从头到尾看不到任何录屏相关提示；录屏状态只在点开贴边小窗的图标条里显示，随条收起。\n- 其余同上一版：点贴边录屏键直接在当前界面开录，不弹共享屏幕授权、状态栏无红条、通知栏无通知；贴边小窗可暂停/继续、转屏自动分段、息屏继续录、录屏房设置「录屏幕外声音」等。",
-  "publishedAt": "2026-12-31T08:21:32Z"
+  "notes": "大肥猪 · 手机版 1.1.61\n\n- **开始录屏时在底部轻提示一条「开始录屏」**，确认已经开录；停止保存、转屏分段、取消等其余提示继续保持不显示，界面上没有其他录屏痕迹（状态栏无红条、通知栏无通知）。\n- 其余同上一版：在当前界面直接开录不跳走、贴边小窗可暂停/继续、转屏自动分段、息屏继续录、录屏房设置「录屏幕外声音」等。",
+  "publishedAt": "2026-12-31T08:30:39Z"
 }
